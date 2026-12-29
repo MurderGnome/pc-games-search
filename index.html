@@ -3,20 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PC Games — Search Repacks &amp; Torrents</title>
-<meta name="description" content="Search PC games, repacks and torrents across BitSearch, TorrentGalaxy, 1337x, SteamRIP, FitGirl, DODI and more.">
+<title>PC Games — Search All Sites</title>
+<meta name="description" content="Search PC games across BitSearch, TorrentGalaxy, 1337x, SteamRIP, FitGirl, DODI, ATOP, AnkerGames and Gnarly Repacks — one box, every site.">
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0e17;color:#e8ecf6}
-.wrap{max-width:980px;margin:0 auto;padding:28px 18px 40px}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 44px}
 .badge{display:inline-block;background:#1e2a4a;color:#8ab4ff;border:1px solid #2c3e68;padding:5px 10px;border-radius:999px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 h1{font-size:42px;margin:14px 0 8px}
 h1 span{color:#7cc4ff}
 p.sub{color:#9aa6c2;margin:0 0 18px;line-height:1.5}
-.fix{background:#052e2b;border:1px solid #115e59;color:#99f6e4;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.5;margin-bottom:14px}
-.card{background:#111827;border:1px solid #1f2b45;border-radius:16px;padding:18px;margin-bottom:14px}
-.card h2{margin:0 0 4px;font-size:16px}
-.card p{margin:0;color:#8b96b0;font-size:13px}
+.hero{background:#111827;border:1px solid #1f2b45;border-radius:16px;padding:18px;margin-bottom:16px}
+.hero label{font-size:13px;color:#8b96b0;display:block;margin-bottom:8px}
+.hero input{width:100%;background:#0b1220;border:1px solid #2a3a5f;color:#fff;border-radius:12px;padding:14px 16px;font-size:17px}
+.hero input:focus{outline:2px solid #2563eb;border-color:#2563eb}
+.example{margin-top:10px;font-size:13px;color:#64748b}
+.example button{background:#1e293b;color:#cbd5e1;border:1px solid #334155;border-radius:999px;padding:5px 10px;margin:2px;cursor:pointer;font-size:12px}
+h2.sec{font-size:16px;margin:26px 0 6px}
+p.secsub{color:#8b96b0;font-size:13px;margin:0 0 12px;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.card{background:#111827;border:1px solid #1f2b45;border-radius:14px;padding:14px}
+.card.dead{opacity:.75}
+.card h3{margin:0;font-size:15px;display:flex;align-items:center;gap:8px}
+.card .dom{color:#64748b;font-size:12px;margin:3px 0 10px}
+.dot{width:9px;height:9px;border-radius:50%;background:#22c55e;flex:0 0 auto}
+.dot.amber{background:#f59e0b}.dot.red{background:#ef4444}
+.card p.note2{color:#8b96b0;font-size:12px;line-height:1.45;margin:8px 0 0}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{background:#2563eb;color:#fff;text-decoration:none;padding:9px 13px;border-radius:10px;font-weight:600;font-size:13px;display:inline-block}
+.btn.alt{background:#0f766e}
+.btn.ghost{background:#1e293b;border:1px solid #334155;color:#cbd5e1}
+.btn.deadbtn{background:#334155;color:#94a3b8}
 .gsc-control-cse{background:transparent!important;border:0!important;padding:8px 0 0!important}
 .gsc-search-box{margin:0!important}
 .gsc-input-box{background:#0b1220!important;border:1px solid #2a3a5f!important;border-radius:12px!important}
@@ -26,75 +43,102 @@ input.gsc-input{background:transparent!important;color:#fff!important}
 .gsc-webResult .gs-title,.gsc-webResult .gs-title b{color:#7cc4ff!important}
 .gsc-url-top,.gsc-url-bottom{color:#64748b!important}
 .gs-snippet{color:#cbd5e1!important}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.row input{flex:1;min-width:200px;background:#0b1220;border:1px solid #2a3a5f;color:#fff;border-radius:12px;padding:12px 14px;font-size:15px}
-.btn{background:#2563eb;color:#fff;text-decoration:none;padding:12px 16px;border-radius:12px;font-weight:600;font-size:14px;display:inline-block}
-.btn.alt{background:#0f766e}
-h3{margin:24px 0 4px;font-size:15px;color:#cbd5e1}
-.sites{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-top:12px}
-.site{background:#111827;border:1px solid #1f2b45;border-radius:12px;padding:12px 14px;text-decoration:none;color:#e2e8f0;font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
-.site:hover{border-color:#3b82f6}
-.site small{color:#64748b}
-.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;flex:0 0 auto}
-.note{color:#64748b;font-size:12px;margin-top:16px;line-height:1.5}
+.panel{background:#111827;border:1px solid #1f2b45;border-radius:16px;padding:18px}
+code{background:#0b1220;border:1px solid #1f2b45;border-radius:6px;padding:1px 5px;font-size:12px;color:#93c5fd}
+.note{color:#64748b;font-size:12px;margin-top:16px;line-height:1.6}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <span class="badge">🎮 Programmable Search Engine</span>
+  <span class="badge">🎮 One box · Every site</span>
   <h1>PC <span>Games</span></h1>
-  <p class="sub">Search PC repacks, torrents and free games across BitSearch, TorrentGalaxy, 1337x, SteamRIP, FitGirl, DODI and more — in one box.</p>
+  <p class="sub">Type a game once, then search it on any site below — each button goes to that site’s own search. The combined Google box is at the bottom.</p>
 
-  <div class="fix">✅ <b>1337x fix:</b> Google indexes <b>1337x.st</b>, not 1337x.to. Use the teal button below, and add the .st / x1337x.* domains in your Google Programmable Search Engine settings so the main box returns them too.</div>
-
-  <div class="card">
-    <h2>1337x only</h2>
-    <p>Type a game, then tap a button:</p>
-    <div class="row">
-      <input id="q" placeholder="e.g. Baldurs Gate 3" autocomplete="off">
-      <a class="btn alt" id="direct" href="https://1337x.to/search/Baldurs+Gate+3/1/">Search 1337x.to ↗</a>
-      <a class="btn" id="g1337" href="https://www.google.com/search?q=site%3A1337x.st+Baldurs+Gate+3">Google: site:1337x.st ↗</a>
+  <div class="hero">
+    <label for="q">Game to search</label>
+    <input id="q" placeholder="e.g. Portal 2" autocomplete="off">
+    <div class="example">Try:
+      <button data-q="Portal 2">Portal 2</button>
+      <button data-q="Baldurs Gate 3">Baldurs Gate 3</button>
+      <button data-q="Stardew Valley">Stardew Valley</button>
+      <button data-q="GTA 5">GTA 5</button>
     </div>
   </div>
 
-  <div class="card">
-    <h2>All sites (Google CSE)</h2>
-    <p>BitSearch · TorrentGalaxy · SteamRIP · FitGirl · DODI · ATOP · AnkerGames · Rave · Gnarly</p>
+  <h2 class="sec">Search each site</h2>
+  <p class="secsub">● Direct site search &nbsp; ● Google index fallback &nbsp; ● Can’t search (see note)</p>
+  <div class="grid" id="grid"></div>
+
+  <h2 class="sec">All sites at once (Google)</h2>
+  <p class="secsub">Combined results from your Programmable Search Engine. To include <code>1337x.st</code> and the bare domains, add the list in the footer note in your Google control panel — this box can only return pages Google has indexed.</p>
+  <div class="panel">
     <script async src="https://cse.google.com/cse.js?cx=d613bbfaede9e4374"></script>
     <div class="gcse-search"></div>
   </div>
 
-  <a class="btn" href="https://cse.google.com/cse?cx=d613bbfaede9e4374">Open full-page search ↗</a>
-
-  <h3>Sites included (11)</h3>
-  <div class="sites" id="sites"></div>
-
-  <p class="note">Engine ID: d613bbfaede9e4374 · Add 1337x.st/*, x1337x.cc/*, x1337x.ws/*, x1337x.eu/*, x1337x.se/* in Programmable Search Engine → Setup → Sites to search.</p>
+  <p class="note">Engine ID: <code>d613bbfaede9e4374</code> · Add these in Programmable Search Engine → Setup → Sites to search:
+  <code>bitsearch.to/*</code> <code>*.bitsearch.to/*</code> <code>torrentgalaxy.to/*</code> <code>*.torrentgalaxy.to/*</code>
+  <code>1337x.to/*</code> <code>*.1337x.to/*</code> <code>1337x.st/*</code> <code>*.1337x.st/*</code> <code>x1337x.cc/*</code> <code>x1337x.ws/*</code> <code>x1337x.eu/*</code> <code>x1337x.se/*</code>
+  <code>steamrip.com/*</code> <code>*.steamrip.com/*</code> <code>rentry.org/gnarly_repacks*</code>
+  <code>atopgames.com/*</code> <code>*.atopgames.com/*</code> <code>ankergames.net/*</code> <code>*.ankergames.net/*</code>
+  <code>dodi-repacks.site/*</code> <code>*.dodi-repacks.site/*</code> <code>fitgirl-repacks.site/*</code> <code>*.fitgirl-repacks.site/*</code>
+  <code>ravegamesearch.pages.dev/*</code></p>
 </div>
 
 <script>
-const sites=[
-  ["BitSearch","bitsearch.to","https://bitsearch.to/"],
-  ["TorrentGalaxy","torrentgalaxy.to","https://torrentgalaxy.to/"],
-  ["1337x (.to)","1337x.to","https://1337x.to/"],
-  ["1337x (.st)","1337x.st","https://1337x.st/"],
-  ["SteamRIP","steamrip.com","https://steamrip.com/"],
-  ["Gnarly Repacks","rentry.org","https://rentry.org/gnarly_repacks"],
-  ["ATOP Games","atopgames.com","https://atopgames.com/"],
-  ["AnkerGames","ankergames.net","https://ankergames.net/"],
-  ["DODI Repacks","dodi-repacks.site","https://dodi-repacks.site/"],
-  ["FitGirl Repacks","fitgirl-repacks.site","https://fitgirl-repacks.site/"],
-  ["Rave Game Search","ravegamesearch.pages.dev","https://ravegamesearch.pages.dev/"]
-];
-document.getElementById('sites').innerHTML=sites.map(s=>`<a class="site" href="${s[2]}"><span style="display:flex;gap:8px;align-items:center"><span class="dot"></span>${s[0]}</span><small>${s[1]} ↗</small></a>`).join('');
+const enc = q => encodeURIComponent((q||'').trim() || 'games');
+const plus = q => ((q||'').trim() || 'games').split(/\s+/).map(encodeURIComponent).join('+');
+const slug = q => ((q||'').trim() || 'games').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+const gsearch = (dom,q) => 'https://www.google.com/search?q=' + encodeURIComponent('site:' + dom + ' ' + ((q||'').trim() || 'games'));
 
-const q=document.getElementById('q'),d=document.getElementById('direct'),g=document.getElementById('g1337');
-q.addEventListener('input',()=>{
-  const v=q.value.trim()||'games';
-  const plus=v.replace(/\s+/g,'+');
-  d.href='https://1337x.to/search/'+encodeURIComponent(plus)+'/1/';
-  g.href='https://www.google.com/search?q='+encodeURIComponent('site:1337x.st '+v);
+const SITES = [
+  {name:'BitSearch', dom:'bitsearch.to', dot:'', note:'Direct search on BitSearch. Also indexed by Google.',
+   url:(q)=>'https://bitsearch.to/search?q='+enc(q), g:'bitsearch.to'},
+  {name:'TorrentGalaxy', dom:'torrentgalaxy.to', dot:'', note:'Direct TGx search. Also indexed by Google.',
+   url:(q)=>'https://torrentgalaxy.to/torrents.php?search='+enc(q), g:'torrentgalaxy.to'},
+  {name:'1337x (.to)', dom:'1337x.to', dot:'amber', note:'Google barely indexes .to (Cloudflare) — use direct search here. Same library as .st.',
+   url:(q)=>'https://1337x.to/search/'+plus(q)+'/1/', g:'1337x.st'},
+  {name:'1337x (.st)', dom:'1337x.st', dot:'', note:'Official mirror Google indexes well. Direct search works too.',
+   url:(q)=>'https://1337x.st/search/'+plus(q)+'/1/', g:'1337x.st'},
+  {name:'SteamRIP', dom:'steamrip.com', dot:'', note:'Direct WordPress search on SteamRIP.',
+   url:(q)=>'https://steamrip.com/?s='+enc(q), g:'steamrip.com'},
+  {name:'Gnarly Repacks', dom:'rentry.org/gnarly_repacks', dot:'amber', note:'One long list page, no search box — open it, then use your browser Find (Ctrl+F) for the game name.',
+   url:()=>'https://rentry.org/gnarly_repacks', g:'rentry.org/gnarly_repacks', label:'Open list + Find'},
+  {name:'ATOP Games', dom:'atopgames.com', dot:'amber', note:'Site is slow/down at times (522 errors). If direct search fails, use the Google button — its pages are indexed.',
+   url:(q)=>'https://atopgames.com/?s='+enc(q), g:'atopgames.com'},
+  {name:'AnkerGames', dom:'ankergames.net', dot:'', note:'No URL search — type the exact game name and the first button opens its game page directly.',
+   url:(q)=>'https://ankergames.net/game/'+slug(q), g:'ankergames.net', label:'Open game page'},
+  {name:'DODI Repacks', dom:'dodi-repacks.site', dot:'', note:'Direct WordPress search on DODI.',
+   url:(q)=>'https://dodi-repacks.site/?s='+enc(q), g:'dodi-repacks.site'},
+  {name:'FitGirl Repacks', dom:'fitgirl-repacks.site', dot:'', note:'Direct WordPress search on FitGirl.',
+   url:(q)=>'https://fitgirl-repacks.site/?s='+enc(q), g:'fitgirl-repacks.site'},
+  {name:'Rave Game Search', dom:'ravegamesearch.pages.dev', dot:'red', dead:true, note:'⚠ Shut down — the domain now only shows a “service shut down” notice, so there is nothing left to search there.',
+   url:()=>'https://ravegamesearch.pages.dev/', label:'Shut-down notice'}
+];
+
+const grid = document.getElementById('grid');
+const qInput = document.getElementById('q');
+
+function render(){
+  const q = qInput.value;
+  grid.innerHTML = SITES.map((s,i)=>{
+    const main = s.url(q);
+    const gbtn = (!s.dead && s.g) ? `<a class="btn ghost" href="${gsearch(s.g,q)}">Google ↗</a>` : '';
+    const label = s.label || ('Search ' + s.name);
+    const cls = s.dead ? 'btn deadbtn' : 'btn';
+    return `<div class="card${s.dead?' dead':''}">
+      <h3><span class="dot ${s.dot}"></span>${s.name}</h3>
+      <div class="dom">${s.dom}</div>
+      <div class="btnrow"><a class="${cls}" href="${main}">${label} ↗</a>${gbtn}</div>
+      <p class="note2">${s.note}</p>
+    </div>`;
+  }).join('');
+}
+qInput.addEventListener('input', render);
+document.querySelectorAll('.example button').forEach(b=>{
+  b.addEventListener('click', ()=>{ qInput.value = b.dataset.q; render(); qInput.focus(); });
 });
+render();
 </script>
 </body>
 </html>
